@@ -1,0 +1,3 @@
+The program runs on several techniques we learned throughout the first semester. The program begins with opening text, and a brief introduction on the goal of the project.
+![Screen Shot 2017-12-15 at 10.36.26 AM.png](https://photos.google.com/search/_tra_/photo/AF1QipPt5-n1iZ9JlbO4dJsLfU2u0mAbY6YOu-qo_9pt)
+The program is then prompted by choosing a number in between one and twelve. This will pull up a brief description of the site, and why it is significant. The program is also in a while loop, meaning that a user can look through as many of the sites as they would like without having to rerun the program. They can also quit at any time by entering 'x'.
